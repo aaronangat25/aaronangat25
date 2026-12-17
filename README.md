@@ -52,15 +52,7 @@
 
 </div>
 
-<br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aaronangat25&background=161B22&border=30363D&stroke=30363D&ring=E6EDF3&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&border_radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=aaronangat25&background=F6F8FA&border=D0D7DE&stroke=D0D7DE&ring=1F2328&fire=1F2328&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&border_radius=6" />
-  <img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=aaronangat25&background=F6F8FA&border=D0D7DE&stroke=D0D7DE&ring=1F2328&fire=1F2328&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&border_radius=6" />
-</picture>
-
-</div>
 
 <br />
 
