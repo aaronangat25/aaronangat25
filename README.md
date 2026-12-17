@@ -67,7 +67,7 @@
 | Project | Overview | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **[GymConnect](https://ironpulse-ph.vercel.app/)** | Gym management and access control system with an integrated online shop | `React` `TypeScript` `FastAPI` `PostgreSQL` | Active |
-| **[I am You](https://iamyou-app.vercel.app/)** | Scheduled email-to-future-self journaling web app | `FastAPI` `Supabase` `Resend` | Active |
+| **[I am You](https://iamyou-app.vercel.app/)** | Scheduled email-to-future-self journaling web app | `React` `TypeScript` `FastAPI` `Supabase` `Render` | Active |
 | **FinQuest: P.E.S.O.** | Offline narrative-driven financial literacy Android game | `Godot 4` `GDScript` `SQLite` | Completed |
 
 <br />
