@@ -39,16 +39,18 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aaronangat25&show_icons=true&bg_color=161B22&border_color=30363D&title_color=E6EDF3&text_color=8B949E&icon_color=E6EDF3&ring_color=E6EDF3&border_radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aaronangat25&show_icons=true&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&icon_color=1F2328&ring_color=1F2328&border_radius=6" />
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=aaronangat25&show_icons=true&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&icon_color=1F2328&ring_color=1F2328&border_radius=6" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=161B22&border_color=30363D&title_color=E6EDF3&text_color=8B949E&border_radius=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&border_radius=6" />
+  <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&border_radius=6" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=161B22&border_color=30363D&title_color=E6EDF3&text_color=8B949E&border_radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&border_radius=6" />
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&border_radius=6" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aaronangat25&background=161B22&border=30363D&stroke=30363D&ring=E6EDF3&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&border_radius=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=aaronangat25&background=F6F8FA&border=D0D7DE&stroke=D0D7DE&ring=1F2328&fire=1F2328&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&border_radius=6" />
+  <img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=aaronangat25&background=F6F8FA&border=D0D7DE&stroke=D0D7DE&ring=1F2328&fire=1F2328&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&border_radius=6" />
 </picture>
+
+</div>
 
 <br />
 
