@@ -1,97 +1,22 @@
 <div align="center">
-
-<!-- Header Banner (Light / Dark Adaptive) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=161B22&height=145&text=Aaron%20Gabriel%20Angat&fontSize=42&fontColor=E6EDF3&fontAlignY=44&desc=Full-Stack%20Developer%20%2F%20Cloud%20Engineer&descSize=15&descAlignY=69&descColor=8B949E" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&color=F6F8FA&height=145&text=Aaron%20Gabriel%20Angat&fontSize=42&fontColor=1F2328&fontAlignY=44&desc=Full-Stack%20Developer%20%2F%20Cloud%20Engineer&descSize=15&descAlignY=69&descColor=656D76" />
-  <img alt="Aaron Gabriel Angat — Full-Stack Developer / Cloud Engineer" src="https://capsule-render.vercel.app/api?type=soft&color=F6F8FA&height=145&text=Aaron%20Gabriel%20Angat&fontSize=42&fontColor=1F2328&fontAlignY=44&desc=Full-Stack%20Developer%20%2F%20Cloud%20Engineer&descSize=15&descAlignY=69&descColor=656D76" width="100%" />
-</picture>
-
-<!-- Animated Typing Tagline -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=1300&color=8B949E&center=true&vCenter=true&width=640&height=30&lines=BSIT+Student+%40+Polytechnic+University+of+the+Philippines;Full-Stack+Web+Development+%26+REST+API+Design;Database+Design+with+PostgreSQL%2C+MongoDB+%26+Supabase;Exploring+Cloud+Fundamentals+with+AWS+%26+Docker" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=1300&color=656D76&center=true&vCenter=true&width=640&height=30&lines=BSIT+Student+%40+Polytechnic+University+of+the+Philippines;Full-Stack+Web+Development+%26+REST+API+Design;Database+Design+with+PostgreSQL%2C+MongoDB+%26+Supabase;Exploring+Cloud+Fundamentals+with+AWS+%26+Docker" />
-  <img alt="BSIT Student at PUP — Full-Stack Developer / Cloud Engineer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=1300&color=656D76&center=true&vCenter=true&width=640&height=30&lines=BSIT+Student+%40+Polytechnic+University+of+the+Philippines;Full-Stack+Web+Development+%26+REST+API+Design;Database+Design+with+PostgreSQL%2C+MongoDB+%26+Supabase;Exploring+Cloud+Fundamentals+with+AWS+%26+Docker" />
-</picture>
-
-<br />
-
-<!-- Links -->
-<a href="https://github.com/aaronangat25"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=E6EDF3" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=flat-square" alt="LinkedIn — Aaron Gabriel Angat" /></a>
-<!-- Optional: uncomment and replace with your email
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=E6EDF3" alt="Email" /></a>
--->
-
+  <img src="https://raw.githubusercontent.com/aaronangat25/aaronangat25/output/metrics-left.svg" alt="GitHub profile stats and coding habits" width="49%" align="top" />
+  <img src="https://raw.githubusercontent.com/aaronangat25/aaronangat25/output/metrics-right.svg" alt="Isometric contributions calendar, languages, and mastered technologies" width="49%" align="top" />
 </div>
-
-<br />
-
-<!-- Status Strip -->
-| Education | Currently Building | Exploring |
-| :--- | :--- | :--- |
-| **BSIT** · PUP | **[GymConnect](https://ironpulse-ph.vercel.app/)** · **[I am You](https://iamyou-app.vercel.app/)** | **AWS** · **Docker** · Cloud Fundamentals |
-
-<br />
-
-### Metrics
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=161B22&border_color=30363D&title_color=E6EDF3&text_color=8B949E&border_radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&border_radius=6" />
-  <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronangat25&layout=compact&langs_count=8&bg_color=F6F8FA&border_color=D0D7DE&title_color=1F2328&text_color=656D76&border_radius=6" />
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aaronangat25&background=161B22&border=30363D&stroke=30363D&ring=E6EDF3&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&border_radius=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=aaronangat25&background=F6F8FA&border=D0D7DE&stroke=D0D7DE&ring=1F2328&fire=1F2328&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&border_radius=6" />
-  <img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=aaronangat25&background=F6F8FA&border=D0D7DE&stroke=D0D7DE&ring=1F2328&fire=1F2328&currStreakLabel=1F2328&sideLabels=656D76&currStreakNum=1F2328&sideNums=1F2328&dates=656D76&border_radius=6" />
-</picture>
-
-</div>
-
-
 
 <br />
 
 ### Selected Projects
 
-| Project | Overview | Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **[GymConnect](https://ironpulse-ph.vercel.app/)** | Gym management and access control system with an integrated online shop | `React` `TypeScript` `FastAPI` `PostgreSQL` | Active |
-| **[I am You](https://iamyou-app.vercel.app/)** | Scheduled email-to-future-self journaling web app | `React` `TypeScript` `FastAPI` `Supabase` `Render` | Active |
-| **FinQuest: P.E.S.O.** | Offline narrative-driven financial literacy Android game | `Godot 4` `GDScript` `SQLite` | Completed |
+| Project | Overview | Stack | Links | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **GymConnect** | Gym management and access control platform with an integrated online shop | `React` `TypeScript` `FastAPI` `PostgreSQL` | [Live](https://ironpulse-ph.vercel.app/) | Active |
+| **I am You** | Scheduled email-to-future-self journaling web application | `React` `TypeScript` `FastAPI` `Supabase` `Render` | [Live](https://iamyou-app.vercel.app/) | Active |
+| **FinQuest: P.E.S.O.** | Offline narrative-driven financial literacy Android game | `Godot 4` `GDScript` `SQLite` | [Repo](https://github.com/aaronangat25/FINQUEST-Financial-game) | Completed |
 
 <br />
-
-### Skills
-
-| Area | Focus |
-| :--- | :--- |
-| **Full-Stack Web Development** | Building end-to-end applications across modern frontends and server-side APIs |
-| **REST API Design & Integration** | Structuring endpoints, handling data flow, and connecting client-server layers |
-| **Database Design & Management** | Relational and document schema modeling across SQL and NoSQL stores |
-| **Cloud Fundamentals** | Core deployment concepts, containerization basics, and AWS services |
-
-<br />
-
-### Tech Stack
-
-| Tier | Technologies |
-| :--- | :--- |
-| **Core Stack** | ![React](https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=E6EDF3) ![TypeScript](https://img.shields.io/badge/TypeScript-24292F?style=flat-square&logo=typescript&logoColor=E6EDF3) ![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=E6EDF3) ![Node.js](https://img.shields.io/badge/Node.js-24292F?style=flat-square&logo=nodedotjs&logoColor=E6EDF3) ![Express.js](https://img.shields.io/badge/Express.js-24292F?style=flat-square&logo=express&logoColor=E6EDF3) ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=E6EDF3) ![FastAPI](https://img.shields.io/badge/FastAPI-24292F?style=flat-square&logo=fastapi&logoColor=E6EDF3) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=E6EDF3) ![MongoDB](https://img.shields.io/badge/MongoDB-24292F?style=flat-square&logo=mongodb&logoColor=E6EDF3) ![Supabase](https://img.shields.io/badge/Supabase-24292F?style=flat-square&logo=supabase&logoColor=E6EDF3) ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=E6EDF3) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=E6EDF3) |
-| **Currently Exploring** | ![AWS](https://img.shields.io/badge/AWS-24292F?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=E6EDF3) |
-
-<br />
-
-### Contributions
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaronangat25/aaronangat25/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaronangat25/aaronangat25/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/aaronangat25/aaronangat25/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  <a href="https://aaronangat25.github.io"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aaron-gabriel-angat-8b3058396/"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:aarongabrielangat@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square" alt="Email" /></a>
 </div>
