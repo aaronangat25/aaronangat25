@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Generate left column (overview and coding habits)
+      - name: Generate left column (overview, lines, and achievements)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics-left.svg
@@ -32,12 +32,20 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Manila
           repositories_affiliations: owner, collaborator, organization_member
-          plugin_habits: yes
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-          plugin_habits_charts_type: classic
-          plugin_habits_from: 200
-          plugin_habits_days: 14
+          plugin_lines: yes
+          plugin_lines_sections: base
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
+          plugin_achievements_limit: 4
+          extras_css: |
+            .items-wrapper {
+              padding: 12px 14px;
+              box-sizing: border-box;
+              border-radius: 12px;
+              border: 1px solid rgba(57, 211, 83, 0.16);
+              background: radial-gradient(circle at 10% 0%, rgba(46, 160, 67, 0.18) 0%, rgba(46, 160, 67, 0.05) 38%, rgba(46, 160, 67, 0) 72%);
+            }
 
       - name: Generate right column (isocalendar, languages, and mastered topics)
         uses: lowlighter/metrics@latest
@@ -59,3 +67,11 @@ jobs:
           plugin_topics_mode: mastered
           plugin_topics_sort: stars
           plugin_topics_limit: 0
+          extras_css: |
+            .items-wrapper {
+              padding: 12px 14px;
+              box-sizing: border-box;
+              border-radius: 12px;
+              border: 1px solid rgba(57, 211, 83, 0.16);
+              background: radial-gradient(circle at 90% 0%, rgba(46, 160, 67, 0.18) 0%, rgba(46, 160, 67, 0.05) 38%, rgba(46, 160, 67, 0) 72%);
+            }
