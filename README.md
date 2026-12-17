@@ -28,9 +28,9 @@
 <br />
 
 <!-- Status Strip -->
-| Education | Currently Building | Past Experience | Exploring |
-| :--- | :--- | :--- | :--- |
-| **BSIT** · PUP | **GymConnect** · Future-Self Journal | Full-Stack Intern · **Ollopa Corp** (`OllopaHRIMS`) | **AWS** · **Docker** · Cloud Fundamentals |
+| Education | Currently Building | Exploring |
+| :--- | :--- | :--- |
+| **BSIT** · PUP | **[GymConnect](https://ironpulse-ph.vercel.app/)** · **[I am You](https://iamyou-app.vercel.app/)** | **AWS** · **Docker** · Cloud Fundamentals |
 
 <br />
 
@@ -66,9 +66,9 @@
 
 | Project | Overview | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[GymConnect](https://github.com/aaronangat25/GymConnect)** | Gym management and access control system with an integrated online shop | `React` `TypeScript` `FastAPI` `PostgreSQL` | Active |
-| **[Future-Self Journal](https://github.com/aaronangat25/future-self-journal)** | Scheduled email-to-future-self journaling web app | `FastAPI` `Supabase` `Resend` | Active |
-| **OllopaHRIMS** | HR internship management system — landing, auth, intern portal, and application form | `React` `Laravel` `MySQL` | Internship |
+| **[GymConnect](https://ironpulse-ph.vercel.app/)** | Gym management and access control system with an integrated online shop | `React` `TypeScript` `FastAPI` `PostgreSQL` | Active |
+| **[I am You](https://iamyou-app.vercel.app/)** | Scheduled email-to-future-self journaling web app | `FastAPI` `Supabase` `Resend` | Active |
+| **FinQuest: P.E.S.O.** | Offline narrative-driven financial literacy Android game | `Godot 4` `GDScript` `SQLite` | Completed |
 
 <br />
 
